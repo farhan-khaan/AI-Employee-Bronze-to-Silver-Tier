@@ -1,0 +1,14 @@
+Subject: Invoice from Acme Corp
+Amount: $250.00
+Date: 2026-02-18
+
+Dear Team,
+
+Please find attached the invoice for consulting services rendered in January 2026.
+Total amount due: $250.00
+Payment terms: Net 30
+
+Thank you for your prompt attention.
+
+Best regards,
+Acme Corp Billing Department

@@ -1,0 +1,17 @@
+# AI Employee — Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# ── Bronze Tier ───────────────────────────────────────────────────────
+watchdog>=4.0.0         # Filesystem Watcher
+
+# ── Silver Tier ───────────────────────────────────────────────────────
+python-dotenv>=1.0.0    # .env support for all watchers
+
+# Gmail Watcher
+google-auth>=2.29.0
+google-auth-oauthlib>=1.2.0
+google-auth-httplib2>=0.2.0
+google-api-python-client>=2.127.0
+
+# LinkedIn Watcher
+requests>=2.31.0

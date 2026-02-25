@@ -1,0 +1,38 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+.secrets/
+AI_Employee_Vault/.env
+AI_Employee_Vault/.secrets/
+AI_Employee_Vault/.env
+AI_Employee_Vault/.secrets/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Node
+node_modules/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Gemini/Antigravity brain (local only)
+.gemini/
+
+# Claude assistant settings
+.claude/
+
+# Secrets
+*.json
+client_secret_*.json
